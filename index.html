@@ -1,0 +1,915 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="SIVA GANESH P – Full Stack Developer Portfolio. Building modern, scalable, and secure web applications." />
+    <title>SIVA GANESH P | Full Stack Developer</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Caveat:wght@600;700&display=swap"
+        rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- ========== PARTICLES BACKGROUND ========== -->
+    <div id="particles-js"></div>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#hero">
+            </a>
+            <div class="d-flex align-items-center gap-3 ms-auto">
+                <button class="btn dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon" id="darkIcon"></i>
+                </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="toggler-icon"><i class="fas fa-bars"></i></span>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="hero" class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7 order-2 order-lg-1" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="hero-content">
+                        <div class="hero-greeting">
+                            <span class="badge-pill"><i class="fas fa-circle-dot pulse-dot"></i> Available for
+                                work</span>
+                        </div>
+                        <h1 class="hero-title">
+                            <span id="typed-text"></span>
+                        </h1>
+                        <p class="hero-subtitle">Crafting pixel-perfect, high-performance web experiences with modern
+                            technologies and creative problem-solving.</p>
+                        <div class="hero-buttons d-flex flex-wrap gap-3 mt-4">
+                            <a href="#projects" class="btn btn-primary-glow">
+                                <i class="fas fa-rocket me-2"></i>View Projects
+                            </a>
+                            <a href="#contact" class="btn btn-outline-glow">
+                                <i class="fas fa-paper-plane me-2"></i>Contact Me
+                            </a>
+                            <a href="assets/SIVA GANESH P.pdf" download="SIVA GANESH P.pdf"
+                                class="btn btn-outline-glow">
+                                <i class="fas fa-download me-2"></i>Download CV
+                            </a>
+                        </div>
+                        <div class="hero-socials mt-5 d-flex gap-3">
+                            <a href="https://github.com/byteWizard-007" target="_blank" rel="noopener noreferrer"
+                                class="social-icon" id="hero-github" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/siva-ganesh-p-1570b6383/" target="_blank"
+                                rel="noopener noreferrer" class="social-icon" id="hero-linkedin" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://www.instagram.com/shivaaahhh.18/" target="_blank" rel="noopener noreferrer"
+                                class="social-icon" id="hero-instagram" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 order-1 order-lg-2 text-center" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-ring"></div>
+                        <div class="hero-image-ring ring2"></div>
+                        <img src="assets/images/profile.png" alt="SIVA GANESH P – Full Stack Developer"
+                            class="hero-profile-img" />
+                        <div class="hero-image-glow"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <p>Scroll Down</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Who I Am</span>
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+            </div>
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 text-center" data-aos="fade-right" data-aos-duration="900">
+                    <div class="about-image-wrapper">
+                        <img src="assets/images/profile.png" alt="SIVA GANESH P" class="about-img" />
+                        <div class="about-img-decoration"></div>
+                        <div class="experience-badge">
+                            <span class="exp-text fresher-badge">&#127775; Fresher</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left" data-aos-duration="900">
+                    <div class="about-content">
+                        <h3 class="about-heading">I'm a <span class="highlight">Full Stack Developer</span></h3>
+                        <p class="about-text">I am a passionate Full Stack Developer who enjoys building modern,
+                            scalable, and secure web applications. I specialize in creating end-to-end solutions — from
+                            intuitive user interfaces to powerful backend APIs and database architecture.</p>
+                        <p class="about-text">With a strong foundation in both frontend and backend technologies, I
+                            bring ideas to life through clean code, thoughtful design, and a dedication to performance
+                            and user experience.</p>
+                        <div class="about-info-grid">
+                            <div class="info-item"><span class="info-label">Name:</span><span class="info-value">SIVA
+                                    GANESH P</span></div>
+                            <div class="info-item"><span class="info-label">Email:</span><span
+                                    class="info-value">shivaganesh34611@gmail.com</span></div>
+                            <div class="info-item"><span class="info-label">Location:</span><span
+                                    class="info-value">Available Worldwide</span></div>
+                            <div class="info-item"><span class="info-label">Status:</span><span
+                                    class="info-value available">Available for hire</span></div>
+                        </div>
+                        <a href="assets/SIVA GANESH P.pdf" download="SIVA GANESH P.pdf"
+                            class="btn btn-primary-glow mt-4">
+                            <i class="fas fa-file-pdf me-2"></i>Download Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="row g-4 mt-5">
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="stat-card text-center">
+                        <div class="stat-icon"><i class="fas fa-code-branch"></i></div>
+                        <div class="stat-number" data-count="20">0</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="stat-card text-center">
+                        <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
+                        <div class="stat-number" data-count="14">0</div>
+                        <div class="stat-label">Technologies Used</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-card text-center">
+                        <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+                        <div class="stat-number">&#127807;</div>
+                        <div class="stat-label">Fresher</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== EDUCATION SECTION ========== -->
+    <section id="education" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">My Background</span>
+                <h2 class="section-title">Education <span class="highlight">Journey</span></h2>
+            </div>
+            <div class="edu-timeline">
+                <!-- College -->
+                <div class="edu-item" data-aos="fade-right" data-aos-delay="0">
+                    <div class="edu-icon-col">
+                        <div class="edu-dot"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="edu-line"></div>
+                    </div>
+                    <div class="edu-card">
+                        <span class="edu-level-badge college-badge">College</span>
+                        <h4 class="edu-name">Dr N.G.P Arts and Science College</h4>
+                        <p class="edu-desc">Bachelor of Science in Computer Science</p>
+                        <div class="edu-footer">
+                            <div class="edu-percent-wrap">
+                                <span class="edu-percent-label">Percentage</span>
+                                <div class="edu-bar-wrap">
+                                    <div class="edu-bar" data-width="70"></div>
+                                </div>
+                                <span class="edu-percent-val">70%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- School -->
+                <div class="edu-item" data-aos="fade-right" data-aos-delay="150">
+                    <div class="edu-icon-col">
+                        <div class="edu-dot"><i class="fas fa-school"></i></div>
+                    </div>
+                    <div class="edu-card">
+                        <span class="edu-level-badge school-badge">School</span>
+                        <h4 class="edu-name">C.S.I Boys Hr Secondary School</h4>
+                        <p class="edu-desc">Higher Secondary Education</p>
+                        <div class="edu-footer">
+                            <div class="edu-percent-wrap">
+                                <span class="edu-percent-label">Percentage</span>
+                                <div class="edu-bar-wrap">
+                                    <div class="edu-bar" data-width="65"></div>
+                                </div>
+                                <span class="edu-percent-val">65%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CAREER GOAL & INTERESTS SECTION ========== -->
+    <section id="career" class="section-padding bg-alt">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Vision & Passion</span>
+                <h2 class="section-title">Career Goal & <span class="highlight">Interests</span></h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="900">
+                    <div class="vision-card career-card h-100">
+                        <div class="vision-icon-wrap"><i class="fas fa-rocket"></i></div>
+                        <h4 class="vision-title">Career Goal</h4>
+                        <p class="vision-text">My dream is to work in foreign countries as a <span
+                                class="highlight-word">Full stackdeveloper</span>. I would love to work in places like
+                            <span class="highlight-word">Germany</span> and <span class="highlight-word">New York</span>
+                            and gain international experience.
+                        </p>
+                        <div class="dream-locations">
+                            <div class="location-badge"><i class="fas fa-map-marker-alt me-1"></i>Germany</div>
+                            <div class="location-badge"><i class="fas fa-map-marker-alt me-1"></i>New York</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="900">
+                    <div class="vision-card interest-card h-100">
+                        <div class="vision-icon-wrap interest-icon"><i class="fas fa-heart-pulse"></i></div>
+                        <h4 class="vision-title">Interests</h4>
+                        <p class="vision-text">I have a strong interest in building modern websites and web
+                            applications. I enjoy creating responsive websites and improving my web development skills
+                            and try to learn <span class="highlight-word">MERN and MEAN stack</span> Applications .</p>
+                        <div class="interest-tags">
+                            <span class="interest-tag"><i class="fas fa-code me-1"></i>Web Dev</span>
+                            <span class="interest-tag"><i class="fas fa-mobile-alt me-1"></i>Responsive Design</span>
+                            <span class="interest-tag"><i class="fas fa-layer-group me-1"></i>MERN/MEAN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== SKILLS SECTION ========== -->
+    <section id="skills" class="section-padding bg-alt">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">What I Know</span>
+                <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+            </div>
+
+            <!-- Frontend -->
+            <h4 class="skills-category-title" data-aos="fade-right">
+                <i class="fas fa-browser me-2"></i>Frontend
+            </h4>
+            <div class="row g-4 mb-5">
+                <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="0">
+                    <div class="skill-card">
+                        <div class="skill-logo-wrapper">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                                alt="HTML5" class="skill-logo" />
+                        </div>
+                        <div class="skill-name">HTML5</div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-width="95"></div>
+                        </div>
+                        <div class="skill-percent">95%</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="100">
+                    <div class="skill-card">
+                        <div class="skill-logo-wrapper">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                                alt="CSS3" class="skill-logo" />
+                        </div>
+                        <div class="skill-name">CSS3</div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-width="90"></div>
+                        </div>
+                        <div class="skill-percent">90%</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="200">
+                    <div class="skill-card">
+                        <div class="skill-logo-wrapper">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                                alt="JavaScript" class="skill-logo" />
+                        </div>
+                        <div class="skill-name">JavaScript</div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-width="88"></div>
+                        </div>
+                        <div class="skill-percent">88%</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="300">
+                    <div class="skill-card">
+                        <div class="skill-logo-wrapper">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+                                alt="Bootstrap" class="skill-logo" />
+                        </div>
+                        <div class="skill-name">Bootstrap</div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-width="92"></div>
+                        </div>
+                        <div class="skill-percent">92%</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="400">
+                <div class="skill-card">
+                    <div class="skill-logo-wrapper">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                            alt="React" class="skill-logo react-spin" />
+                    </div>
+                    <div class="skill-name">React</div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-bar" data-width="50"></div>
+                    </div>
+                    <div class="skill-percent">50%</div>
+                </div>
+            </div>
+            <!-- Backend -->
+            <h4 class="skills-category-title" data-aos="fade-right">
+                <i class="fas fa-server me-2"></i>Backend
+            </h4>
+            <div class="row g-4 mb-5">
+                <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="0">
+                    <div class="skill-card">
+                        <div class="skill-logo-wrapper">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+                                alt="Node.js" class="skill-logo" />
+                        </div>
+                        <div class="skill-name">Node.js</div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-width="85"></div>
+                        </div>
+                        <div class="skill-percent">85%</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="100">
+                    <div class="skill-card">
+                        <div class="skill-logo-wrapper">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
+                                alt="Express.js" class="skill-logo express-logo" />
+                        </div>
+                        <div class="skill-name">Express.js</div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-width="82"></div>
+                        </div>
+                        <div class="skill-percent">82%</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Database -->
+            <h4 class="skills-category-title" data-aos="fade-right">
+                <i class="fas fa-database me-2"></i>Database
+            </h4>
+            <div class="row g-4 mb-5">
+                <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="0">
+                    <div class="skill-card">
+                        <div class="skill-logo-wrapper">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+                                alt="MongoDB" class="skill-logo" />
+                        </div>
+                        <div class="skill-name">MongoDB</div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-width="83"></div>
+                        </div>
+                        <div class="skill-percent">83%</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="100">
+                    <div class="skill-card">
+                        <div class="skill-logo-wrapper">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+                                alt="MySQL" class="skill-logo" />
+                        </div>
+                        <div class="skill-name">MySQL</div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-width="80"></div>
+                        </div>
+                        <div class="skill-percent">80%</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools -->
+            <h4 class="skills-category-title" data-aos="fade-right">
+                <i class="fas fa-tools me-2"></i>Tools
+            </h4>
+            <div class="row g-4">
+                <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="0">
+                    <div class="skill-card">
+                        <div class="skill-logo-wrapper">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"
+                                class="skill-logo" />
+                        </div>
+                        <div class="skill-name">Git</div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-width="90"></div>
+                        </div>
+                        <div class="skill-percent">90%</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="100">
+                    <div class="skill-card">
+                        <div class="skill-logo-wrapper">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+                                alt="GitHub" class="skill-logo github-skill-logo" />
+                        </div>
+                        <div class="skill-name">GitHub</div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-width="90"></div>
+                        </div>
+                        <div class="skill-percent">90%</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="200">
+                    <div class="skill-card">
+                        <div class="skill-logo-wrapper">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg"
+                                alt="Postman" class="skill-logo" />
+                        </div>
+                        <div class="skill-name">Postman</div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-width="88"></div>
+                        </div>
+                        <div class="skill-percent">88%</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="flip-up" data-aos-delay="300">
+                    <div class="skill-card">
+                        <div class="skill-logo-wrapper">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+                                alt="VS Code" class="skill-logo" />
+                        </div>
+                        <div class="skill-name">VS Code</div>
+                        <div class="skill-bar-wrap">
+                            <div class="skill-bar" data-width="95"></div>
+                        </div>
+                        <div class="skill-percent">95%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== AI TOOLS SECTION ========== -->
+    <section id="ai-tools" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Powered By AI</span>
+                <h2 class="section-title">AI Tools <span class="highlight">I Use</span></h2>
+                <p class="section-subtitle">I use these AI tools to help build my projects.</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <!-- ChatGPT -->
+                <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="ai-tool-card text-center">
+                        <div class="ai-tool-logo chatgpt-logo">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg"
+                                alt="ChatGPT"
+                                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                            <span class="ai-logo-fallback" style="display:none">GPT</span>
+                        </div>
+                        <p class="ai-tool-name">ChatGPT</p>
+                    </div>
+                </div>
+                <!-- Claude -->
+                <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="50">
+                    <div class="ai-tool-card text-center">
+                        <div class="ai-tool-logo claude-logo">
+                            <span class="ai-logo-text" style="font-family: serif; font-style: italic;">C</span>
+                        </div>
+                        <p class="ai-tool-name">Claude</p>
+                    </div>
+                </div>
+                <!-- Cursor -->
+                <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="ai-tool-card text-center">
+                        <div class="ai-tool-logo cursor-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                                alt="Cursor" style="filter: grayscale(100%) brightness(200%);" />
+                        </div>
+                        <p class="ai-tool-name">Cursor</p>
+                    </div>
+                </div>
+                <!-- Lovable -->
+                <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="ai-tool-card text-center">
+                        <div class="ai-tool-logo lovable-logo">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <p class="ai-tool-name">Lovable</p>
+                    </div>
+                </div>
+                <!-- Bolt.ai -->
+                <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="ai-tool-card text-center">
+                        <div class="ai-tool-logo bolt-logo">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <p class="ai-tool-name">Bolt.ai</p>
+                    </div>
+                </div>
+                <!-- Replit -->
+                <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="250">
+                    <div class="ai-tool-card text-center">
+                        <div class="ai-tool-logo replit-logo"
+                            style="background: #F26207; box-shadow: 0 8px 24px rgba(242,98,7,0.35);">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Repl.it_logo.svg" alt="Replit"
+                                onerror="this.style.display='none';this.nextElementSibling.style.display='block'"
+                                style="filter: brightness(0) invert(1); width: 32px; height: 32px;" />
+                            <i class="fas fa-code ai-logo-fallback" style="display:none; color: white;"></i>
+                        </div>
+                        <p class="ai-tool-name">Replit</p>
+                    </div>
+                </div>
+                <!-- Black Box -->
+                <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="ai-tool-card text-center">
+                        <div class="ai-tool-logo blackbox-logo"
+                            style="background: #000; box-shadow: 0 8px 24px rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.1);">
+                            <span class="ai-logo-text"
+                                style="color: white; font-weight: 900; letter-spacing: -2px;">BB</span>
+                        </div>
+                        <p class="ai-tool-name">Black Box</p>
+                    </div>
+                </div>
+                <!-- Vercel -->
+                <div class="col-6 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="350">
+                    <div class="ai-tool-card text-center">
+                        <div class="ai-tool-logo vercel-logo"
+                            style="background: #000; box-shadow: 0 8px 24px rgba(0,0,0,0.35);">
+                            <svg viewBox="0 0 1155 1000" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                style="width: 24px; height: 24px;">
+                                <path d="M577.344 0L1154.69 1000H0L577.344 0Z" fill="white" />
+                            </svg>
+                        </div>
+                        <p class="ai-tool-name">Vercel</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== PROJECTS SECTION ========== -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+            </div>
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project1.png" alt="AI & Blockchain Certificate Validation System"
+                                class="project-img" />
+                            <div class="project-overlay">
+                                <a href="https://github.com/byteWizard-007" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-overlay"><i class="fab fa-github me-2"></i>GitHub</a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-overlay-primary"><i
+                                        class="fas fa-external-link-alt me-2"></i>Live Demo</a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span class="project-tag">AI</span>
+                                <span class="project-tag">Blockchain</span>
+                                <span class="project-tag">Node.js</span>
+                            </div>
+                            <h5 class="project-title">AI & Blockchain Certificate Validation System</h5>
+                            <p class="project-desc">A next-generation certificate validation platform leveraging AI
+                                verification and blockchain immutability to ensure authentic, tamper-proof credentials.
+                            </p>
+                            <div class="project-footer">
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-project-live"><i
+                                        class="fas fa-eye me-2"></i>Live Project</a>
+                                <a href="https://github.com/byteWizard-007" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-project-github"><i class="fab fa-github me-2"></i>Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project2.png" alt="Gadget Rental Website" class="project-img" />
+                            <div class="project-overlay">
+                                <a href="https://github.com/byteWizard-007" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-overlay"><i class="fab fa-github me-2"></i>GitHub</a>
+                                <a href="https://gadgetrentalmanagement.onrender.com" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-overlay-primary"><i
+                                        class="fas fa-external-link-alt me-2"></i>Live Demo</a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span class="project-tag">MongoDB</span>
+                                <span class="project-tag">Express</span>
+                                <span class="project-tag">Bootstrap</span>
+                            </div>
+                            <h5 class="project-title">Gadget Rental Website</h5>
+                            <p class="project-desc">A full-featured e-commerce platform for gadget rentals with booking
+                                management, user authentication, and real-time availability tracking.</p>
+                            <div class="project-footer">
+                                <a href="https://gadgetrentalmanagement.onrender.com" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-project-live"><i
+                                        class="fas fa-eye me-2"></i>Live Project</a>
+                                <a href="https://github.com/byteWizard-007" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-project-github"><i class="fab fa-github me-2"></i>Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project3.png" alt="Vehicle Service Management System"
+                                class="project-img" />
+                            <div class="project-overlay">
+                                <a href="https://github.com/byteWizard-007" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-overlay"><i class="fab fa-github me-2"></i>GitHub</a>
+                                <a href="https://vehicleservicemanagement-cu8j.onrender.com/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-overlay-primary"><i
+                                        class="fas fa-external-link-alt me-2"></i>Live Demo</a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span class="project-tag">MySQL</span>
+                                <span class="project-tag">Node.js</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                            <h5 class="project-title">Vehicle Service Management System</h5>
+                            <p class="project-desc">A comprehensive garage management platform with appointment
+                                scheduling, service history tracking, and automated service reminders for customers.</p>
+                            <div class="project-footer">
+                                <a href="https://vehicleservicemanagement-cu8j.onrender.com/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-project-live"><i
+                                        class="fas fa-eye me-2"></i>Live Project</a>
+                                <a href="https://github.com/byteWizard-007" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-project-github"><i class="fab fa-github me-2"></i>Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <section id="services" class="section-padding bg-alt">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">What I Offer</span>
+                <h2 class="section-title">My <span class="highlight">Services</span></h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-card text-center">
+                        <div class="service-icon-wrapper">
+                            <i class="fas fa-code service-icon"></i>
+                        </div>
+                        <h5 class="service-title">Web Development</h5>
+                        <p class="service-desc">Building responsive, lightning-fast websites using modern HTML5, CSS3,
+                            and JavaScript with cutting-edge design standards.</p>
+                        <div class="service-hover-line"></div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card text-center">
+                        <div class="service-icon-wrapper">
+                            <i class="fas fa-layer-group service-icon"></i>
+                        </div>
+                        <h5 class="service-title">Full Stack Development</h5>
+                        <p class="service-desc">End-to-end application development from intuitive frontend interfaces to
+                            scalable and secure backend architectures.</p>
+                        <div class="service-hover-line"></div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card text-center">
+                        <div class="service-icon-wrapper">
+                            <i class="fas fa-server service-icon"></i>
+                        </div>
+                        <h5 class="service-title">Backend API Development</h5>
+                        <p class="service-desc">Designing and building robust RESTful APIs with Node.js and Express,
+                            ensuring performance, security, and scalability.</p>
+                        <div class="service-hover-line"></div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card text-center">
+                        <div class="service-icon-wrapper">
+                            <i class="fas fa-paint-brush service-icon"></i>
+                        </div>
+                        <h5 class="service-title">UI Design</h5>
+                        <p class="service-desc">Crafting modern, engaging, and accessible user interfaces with
+                            glassmorphism, animations, and user-centric design thinking.</p>
+                        <div class="service-hover-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact <span class="highlight">Me</span></h2>
+            </div>
+            <div class="row g-5">
+                <!-- Contact Info -->
+                <div class="col-lg-5" data-aos="fade-right" data-aos-duration="900">
+                    <div class="contact-info-card">
+                        <h4 class="contact-info-title">Let's Work Together</h4>
+                        <p class="contact-info-text">Have a project in mind? I'd love to hear about it. Send me a
+                            message and let's create something amazing together.</p>
+                        <div class="contact-info-list">
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <p class="contact-info-label">Email</p>
+                                    <a href="mailto:shivaganesh34611@gmail.com"
+                                        class="contact-info-value">shivaganesh34611@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+                                <div>
+                                    <p class="contact-info-label">Phone</p>
+                                    <a href="tel:+918610443457" class="contact-info-value">+91 8610443457</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fab fa-github"></i></div>
+                                <div>
+                                    <p class="contact-info-label">GitHub</p>
+                                    <a href="https://github.com/byteWizard-007" target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="contact-info-value">github.com/byteWizard-007</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fab fa-linkedin-in"></i></div>
+                                <div>
+                                    <p class="contact-info-label">LinkedIn</p>
+                                    <a href="https://www.linkedin.com/in/siva-ganesh-p-1570b6383/" target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="contact-info-value">linkedin.com/in/siva-ganesh-p-1570b6383</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fab fa-instagram"></i></div>
+                                <div>
+                                    <p class="contact-info-label">Instagram</p>
+                                    <a href="https://www.instagram.com/shivaaahhh.18/" target="_blank"
+                                        rel="noopener noreferrer" class="contact-info-value">@shivaaahhh.18</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-socials mt-4 d-flex gap-3">
+                            <a href="https://github.com/byteWizard-007" target="_blank" rel="noopener noreferrer"
+                                class="social-icon" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/siva-ganesh-p-1570b6383/" target="_blank"
+                                rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://www.instagram.com/shivaaahhh.18/" target="_blank" rel="noopener noreferrer"
+                                class="social-icon" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Contact Form -->
+                <div class="col-lg-7" data-aos="fade-left" data-aos-duration="900">
+                    <form id="contactForm" class="contact-form glass-card" novalidate>
+                        <div class="mb-4">
+                            <label for="contactName" class="form-label">Your Name</label>
+                            <input type="text" class="form-control custom-input" id="contactName" name="from_name"
+                                placeholder="John Doe" required />
+                        </div>
+                        <div class="mb-4">
+                            <label for="contactEmail" class="form-label">Your Email</label>
+                            <input type="email" class="form-control custom-input" id="contactEmail" name="reply_to"
+                                placeholder="john@example.com" required />
+                        </div>
+                        <div class="mb-4">
+                            <label for="contactMessage" class="form-label">Message</label>
+                            <textarea class="form-control custom-input" id="contactMessage" name="message" rows="6"
+                                placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary-glow w-100" id="submitBtn">
+                            <span id="submitText"><i class="fas fa-paper-plane me-2"></i>Send Message</span>
+                            <span id="submitLoading" class="d-none"><i
+                                    class="fas fa-spinner fa-spin me-2"></i>Sending...</span>
+                        </button>
+                        <div id="formSuccess" class="alert-message success d-none mt-3">
+                            <i class="fas fa-check-circle me-2"></i>Message sent successfully! I'll get back to you
+                            soon.
+                        </div>
+                        <div id="formError" class="alert-message error d-none mt-3">
+                            <i class="fas fa-triangle-exclamation me-2"></i>Something went wrong. Please try again or
+                            email directly.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <p class="section-title ren">"If it works, don't touch it. If it breaks, blame the Backend."</p>
+                    <p>Building the future of the web, one line of code at a time.</p>
+                </div>
+                <div class="footer-socials d-flex gap-3 justify-content-center">
+                    <a href="https://github.com/byteWizard-007" target="_blank" rel="noopener noreferrer"
+                        class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/siva-ganesh-p-1570b6383/" target="_blank"
+                        rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com/shivaaahhh.18/" target="_blank" rel="noopener noreferrer"
+                        class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2026 SIVA GANESH P | Full Stack Developer Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <a href="#hero" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- ===== SCRIPTS ===== -->
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
